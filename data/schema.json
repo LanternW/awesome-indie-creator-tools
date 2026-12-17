@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Indie creator tools directory",
+  "type": "object",
+  "required": [
+    "version",
+    "updated",
+    "tools"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "tools": {
+      "type": "array",
+      "minItems": 30,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "url",
+          "category",
+          "pricing",
+          "platforms",
+          "problem",
+          "audience",
+          "source",
+          "lastVerified"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "category": {
+            "enum": [
+              "game-dev",
+              "video-captions",
+              "writing",
+              "distribution",
+              "data-analytics",
+              "agent-skills"
+            ]
+          },
+          "pricing": {
+            "enum": [
+              "open-source",
+              "free",
+              "freemium",
+              "paid",
+              "revenue-share",
+              "unknown"
+            ]
+          },
+          "platforms": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "problem": {
+            "type": "string",
+            "minLength": 10
+          },
+          "audience": {
+            "type": "string",
+            "minLength": 3
+          },
+          "source": {
+            "type": "string",
+            "format": "uri"
+          },
+          "lastVerified": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

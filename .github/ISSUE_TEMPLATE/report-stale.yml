@@ -1,0 +1,12 @@
+name: Report stale or wrong entry
+description: A listed tool changed pricing, died, or is described incorrectly
+labels: [stale]
+body:
+  - type: input
+    id: tool
+    attributes: { label: Tool name }
+    validations: { required: true }
+  - type: textarea
+    id: evidence
+    attributes: { label: What changed, with source link }
+    validations: { required: true }

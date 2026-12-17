@@ -1,0 +1,23 @@
+name: Suggest a tool
+description: Propose a tool for the directory
+labels: [submission]
+body:
+  - type: input
+    id: name
+    attributes: { label: Tool name }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Official URL }
+    validations: { required: true }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [game-dev, video-captions, writing, distribution, data-analytics, agent-skills]
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Pricing/license evidence link and the workflow problem it solves.
+    validations: { required: true }

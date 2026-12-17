@@ -1,0 +1,28 @@
+{
+  "name": "awesome-indie-creator-tools",
+  "version": "0.1.0",
+  "description": "Structured, verified directory of tools for indie creators and game developers",
+  "type": "module",
+  "license": "MIT",
+  "author": "cy3329520",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cy3329520/awesome-indie-creator-tools"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "awesome",
+    "indie",
+    "creator-tools",
+    "game-development",
+    "agent-skills"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "validate": "node tools/validate.mjs",
+    "render": "node tools/render.mjs",
+    "search": "node tools/search.mjs"
+  }
+}
