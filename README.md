@@ -40,6 +40,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [Buzz](https://github.com/chidiwilliams/buzz) | open-source | Windows, macOS, Linux | Transcribe audio/video offline to TXT, SRT or VTT with Whisper. | Creators who cannot upload footage to cloud tools | 2026-12-17 |
 | [LosslessCut](https://github.com/mifi/lossless-cut) | open-source | Windows, macOS, Linux | Trim long recordings instantly without re-encoding quality loss. | Anyone cutting highlights from long footage | 2026-12-17 |
 | [Whisper](https://github.com/openai/whisper) | open-source | Windows, macOS, Linux | Run speech recognition locally as a scriptable step in a caption pipeline. | Developers automating subtitle generation | 2026-12-17 |
+| [SpokesX Multilingual Video Localization Calculator](https://www.spokesx.com/tools/multilingual-video-localization-calculator) | free | Web | Models 8-locale Latin and CJK script expansion, spoken duration trim targets, and 9:16 caption CPL safe-zone caps locally before rendering multi-market videos. | Indie creators and lean teams adapting short-form videos across international markets | 2026-12-17 |
 
 ### Write novels
 
