@@ -46,7 +46,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | Tool | Pricing | Platforms | Solves | Best for | Verified |
 |---|---|---|---|---|---|
 | [novelWriter](https://novelwriter.io) | open-source | Windows, macOS, Linux | Draft a novel as plain-text scene files that work well with Git backups. | Novelists who want files they fully own | 2026-12-17 |
-| [Manuskript](https://theologeek.ch/manuskript) | open-source | Windows, Linux | Outline with index cards, character sheets and the snowflake method. | Planners switching from Scrivener-style tools | 2026-12-17 |
+| [Manuskript](https://www.theologeek.ch/manuskript/) | open-source | Windows, Linux | Outline with index cards, character sheets and the snowflake method. | Planners switching from Scrivener-style tools | 2026-12-17 |
 | [bibisco](https://bibisco.com) | freemium | Windows, macOS, Linux | Plan characters, scenes and storylines with guided interview questions. | Character-driven fiction writers | 2026-12-17 |
 | [Zettlr](https://zettlr.com) | open-source | Windows, macOS, Linux | Write long Markdown manuscripts with citations and Pandoc export. | Research-heavy authors and academics | 2026-12-17 |
 | [Pandoc](https://pandoc.org) | open-source | Windows, macOS, Linux | Convert manuscripts between Markdown, DOCX, EPUB, HTML and PDF in one command. | Authors publishing in multiple formats | 2026-12-17 |
