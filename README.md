@@ -41,6 +41,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [LosslessCut](https://github.com/mifi/lossless-cut) | open-source | Windows, macOS, Linux | Trim long recordings instantly without re-encoding quality loss. | Anyone cutting highlights from long footage | 2026-12-17 |
 | [Whisper](https://github.com/openai/whisper) | open-source | Windows, macOS, Linux | Run speech recognition locally as a scriptable step in a caption pipeline. | Developers automating subtitle generation | 2026-12-17 |
 | [SpokesX Multilingual Video Localization Calculator](https://www.spokesx.com/tools/multilingual-video-localization-calculator) | free | Web | Models 8-locale Latin and CJK script expansion, spoken duration trim targets, and 9:16 caption CPL safe-zone caps locally before rendering multi-market videos. | Indie creators and lean teams adapting short-form videos across international markets | 2026-12-18 |
+| [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) | free | Web | Audits WCAG 2.2 AA/AAA title contrast across 16:9, 9:16, 4:5, and 1:1 safe zones and generates zero-CLS HTML5 poster markup locally without uploading files. | Indie creators and web teams shipping accessible video thumbnails and HTML5 posters | 2026-12-18 |
 
 ### Write novels
 
